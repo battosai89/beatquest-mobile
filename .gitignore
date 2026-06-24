@@ -1,1 +1,4 @@
-node_modules/\n.expo/\ndist/\n*.tsbuildinfo
+node_modules/
+.expo/
+dist/
+*.tsbuildinfo

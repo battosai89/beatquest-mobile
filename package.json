@@ -3,22 +3,25 @@
   "version": "1.0.0",
   "main": "index.ts",
   "dependencies": {
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "babel-preset-expo": "^56.0.15",
     "expo": "~56.0.12",
+    "expo-apple-authentication": "~56.0.4",
+    "expo-audio": "~56.0.12",
+    "expo-auth-session": "~56.0.14",
+    "expo-file-system": "~56.0.8",
+    "expo-haptics": "~56.0.3",
     "expo-status-bar": "~56.0.4",
+    "expo-web-browser": "~56.0.5",
     "react": "19.2.3",
     "react-native": "0.85.3",
-    "expo-audio": "~56.0.12",
     "react-native-gesture-handler": "~2.31.1",
     "react-native-reanimated": "4.3.1",
-    "expo-haptics": "~56.0.3",
-    "@react-native-async-storage/async-storage": "2.2.0",
-    "expo-file-system": "~56.0.8",
-    "expo-auth-session": "~56.0.14",
-    "expo-web-browser": "~56.0.5",
-    "expo-apple-authentication": "~56.0.4"
+    "vlq": "^2.0.4"
   },
   "devDependencies": {
     "@types/react": "~19.2.2",
+    "eas-cli": "^20.3.0",
     "typescript": "~6.0.3"
   },
   "scripts": {
